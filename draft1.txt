@@ -1,0 +1,15 @@
+// Optional JS: start/stop loader
+const loader = document.querySelector('.loader');
+
+// Example: hide loader after 5 seconds
+// setTimeout(() => {
+//   loader.style.display = 'none';
+// }, 5000);
+// Wait for the page to load
+window.addEventListener('load', () => {
+    // The 'spin-all' animation in your CSS is 4 seconds long.
+    // We wait 4000ms (4 seconds) then redirect.
+    setTimeout(() => {
+        window.location.href = 'portfolio.html'; // <--- CHANGE THIS to your next page
+    }, 2500); 
+});
